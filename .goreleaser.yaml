@@ -14,6 +14,6 @@ brews:
 
     repository:
       owner: bishalr0y
-      name: homebrew-bishalr0y
+      name: homebrew-tap
 
     directory: Formula

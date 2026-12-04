@@ -41,7 +41,7 @@ TCP listeners are shown by default (press `u` in the TUI to include UDP). Each r
 ### Using Homebrew (Recommended on macOS)
 
 ```bash
-brew tap bishalr0y/homebrew-bishalr0y
+brew tap bishalr0y/tap
 brew install pman
 ```
 
